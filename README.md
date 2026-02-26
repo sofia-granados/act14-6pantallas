@@ -1,5 +1,5 @@
 # myapp
-
+# sofia granados sanchez 6-j
 # web
 <img width="548" height="854" alt="image" src="https://github.com/user-attachments/assets/f1441348-25e6-4323-9175-dc4e916015f6" />
 <img width="546" height="852" alt="image" src="https://github.com/user-attachments/assets/6d26e3a2-049f-40ea-95f9-4b39da0ef27e" />
